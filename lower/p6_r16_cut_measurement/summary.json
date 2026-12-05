@@ -1,0 +1,41 @@
+{
+  "pairs": 1471,
+  "duplicate_on_rows_skipped": 279,
+  "M1": {
+    "optimistic_upper": 2.3634924680178595,
+    "point": 1.8280006470837165,
+    "conservative": 1.4215442882263396
+  },
+  "coreHours": {
+    "OFF_point": 4940072.03728362,
+    "ON_point": 2702441.171879805,
+    "OFF_upper95": 5512239.339212986,
+    "ON_lower95": 2332242.961948298,
+    "OFF_lower95": 4367904.735354255,
+    "ON_upper95": 3072639.3818113115,
+    "reg_low": 0.2813888888888889,
+    "reg_high": 8.28138888888889
+  },
+  "depthTable": {
+    "OFF": {
+      "d2_states": 8023993.142857143,
+      "d3_states": 11075438794.181818,
+      "d4_states": 5723402909537.779,
+      "d5_terminals": 889491295484155.5,
+      "time_d_le3_coreh": 81.94976253968254,
+      "time_d45_coreh": 4939990.087521081
+    },
+    "ON": {
+      "d2_states": 7604307.324675324,
+      "d3_states": 7627969610.805195,
+      "d4_states": 3467417019529.994,
+      "d5_terminals": 311197028559652.1,
+      "time_d_le3_coreh": 63.394209004329,
+      "time_d45_coreh": 2702377.7776708,
+      "closed_d2": 419685.8181818182,
+      "closed_d3": 1784883814.6493506,
+      "closed_d45": 161568359211872.3
+    }
+  },
+  "scope": "measurement only, no exclusion claim"
+}
