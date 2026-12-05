@@ -1,0 +1,8 @@
+'use strict';
+const fs=require('fs'),path=require('path'),cp=require('child_process');
+const [aFile,bFile,dataDir,work]=process.argv.slice(2);if(!aFile||!bFile||!dataDir||!work)throw Error('usage: node negative_tests.cjs a.json b.json yu_data test-output-dir');
+fs.mkdirSync(work,{recursive:true});const a=JSON.parse(fs.readFileSync(aFile)),b=JSON.parse(fs.readFileSync(bFile)),cmp=path.join(__dirname,'compare.cjs');
+function run(name,A,B,dir,shouldPass){let af=path.join(work,name+'-a.json'),bf=path.join(work,name+'-b.json'),out=path.join(work,name+'-out.json');fs.writeFileSync(af,JSON.stringify(A));fs.writeFileSync(bf,JSON.stringify(B));let r=cp.spawnSync(process.execPath,[cmp,af,bf,dir,out],{encoding:'utf8'});if((r.status===0)!==shouldPass)throw Error(name+' unexpected exit '+r.status);console.log(name+': '+(shouldPass?'accepted':'rejected'))}
+const clone=x=>JSON.parse(JSON.stringify(x));run('valid',a,b,dataDir,true);for(const side of ['a','b']){let A=clone(a),B=clone(b),list=side==='a'?A.cases:B.yu0.results;for(let i=1;i<list.length;i++)list[i]=clone(list[0]);run('duplicate-'+side,A,B,dataDir,false);A=clone(a);B=clone(b);list=side==='a'?A.cases:B.yu0.results;list.pop();run('missing-'+side,A,B,dataDir,false);A=clone(a);B=clone(b);list=side==='a'?A.cases:B.yu0.results;list[0].status='COVER_FOUND';run('altered-status-'+side,A,B,dataDir,false)}
+const badDir=path.join(work,'altered-data');fs.mkdirSync(badDir,{recursive:true});for(const n of ['nist7.txt','rank7-21-profiles.txt','rank7-21-right-forms.txt','RANK.md','PROFILE_CUTS.md'])fs.copyFileSync(path.join(dataDir,n),path.join(badDir,n));fs.appendFileSync(path.join(badDir,'rank7-21-profiles.txt'),'\n');run('altered-input',a,b,badDir,false);
+console.log('all checks passed');
