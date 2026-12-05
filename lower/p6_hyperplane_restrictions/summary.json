@@ -1,0 +1,429 @@
+{
+  "records": [
+    {
+      "record": 531,
+      "u": 1,
+      "budget": 13,
+      "runs": [
+        {
+          "r": 10,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 1
+        },
+        {
+          "r": 11,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 0
+        },
+        {
+          "r": 12,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 13
+        },
+        {
+          "r": 13,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 42269
+        }
+      ],
+      "status": "EXHAUSTED_THROUGH_BUDGET",
+      "additional_attempt": {
+        "r": 14,
+        "status": "TIME_LIMIT_INCOMPLETE",
+        "conclusion": "not exhausted"
+      }
+    },
+    {
+      "record": 532,
+      "u": 2,
+      "budget": 14,
+      "runs": [
+        {
+          "r": 11,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 1
+        },
+        {
+          "r": 12,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 0
+        },
+        {
+          "r": 13,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 402
+        },
+        {
+          "r": 14,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 766337
+        }
+      ],
+      "status": "NO_SOLUTION_UP_TO_RMAX"
+    },
+    {
+      "record": 533,
+      "u": 4,
+      "budget": 14,
+      "runs": [
+        {
+          "r": 11,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 1
+        },
+        {
+          "r": 12,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 0
+        },
+        {
+          "r": 13,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 1
+        },
+        {
+          "r": 14,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 11959
+        }
+      ],
+      "status": "NO_SOLUTION_UP_TO_RMAX"
+    },
+    {
+      "record": 534,
+      "u": 5,
+      "budget": 14,
+      "runs": [
+        {
+          "r": 11,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 1
+        },
+        {
+          "r": 12,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 0
+        },
+        {
+          "r": 13,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 1
+        },
+        {
+          "r": 14,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 11916
+        }
+      ],
+      "status": "NO_SOLUTION_UP_TO_RMAX"
+    },
+    {
+      "record": 535,
+      "u": 6,
+      "budget": 14,
+      "runs": [
+        {
+          "r": 11,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 1
+        },
+        {
+          "r": 12,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 0
+        },
+        {
+          "r": 13,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 1
+        },
+        {
+          "r": 14,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 11925
+        }
+      ],
+      "status": "NO_SOLUTION_UP_TO_RMAX"
+    },
+    {
+      "record": 536,
+      "u": 9,
+      "budget": 14,
+      "runs": [
+        {
+          "r": 11,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 1
+        },
+        {
+          "r": 12,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 0
+        },
+        {
+          "r": 13,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 4
+        },
+        {
+          "r": 14,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 16962
+        }
+      ],
+      "status": "NO_SOLUTION_UP_TO_RMAX"
+    },
+    {
+      "record": 537,
+      "u": 10,
+      "budget": 14,
+      "runs": [
+        {
+          "r": 11,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 1
+        },
+        {
+          "r": 12,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 0
+        },
+        {
+          "r": 13,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 6
+        },
+        {
+          "r": 14,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 22571
+        }
+      ],
+      "status": "NO_SOLUTION_UP_TO_RMAX"
+    },
+    {
+      "record": 538,
+      "u": 11,
+      "budget": 14,
+      "runs": [
+        {
+          "r": 11,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 1
+        },
+        {
+          "r": 12,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 0
+        },
+        {
+          "r": 13,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 1
+        },
+        {
+          "r": 14,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 11158
+        }
+      ],
+      "status": "NO_SOLUTION_UP_TO_RMAX"
+    },
+    {
+      "record": 539,
+      "u": 18,
+      "budget": 14,
+      "runs": [
+        {
+          "r": 11,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 1
+        },
+        {
+          "r": 12,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 0
+        },
+        {
+          "r": 13,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 4
+        },
+        {
+          "r": 14,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 17108
+        }
+      ],
+      "status": "NO_SOLUTION_UP_TO_RMAX"
+    },
+    {
+      "record": 540,
+      "u": 19,
+      "budget": 14,
+      "runs": [
+        {
+          "r": 11,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 1
+        },
+        {
+          "r": 12,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 0
+        },
+        {
+          "r": 13,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 0
+        },
+        {
+          "r": 14,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 10497
+        }
+      ],
+      "status": "NO_SOLUTION_UP_TO_RMAX"
+    },
+    {
+      "record": 541,
+      "u": 27,
+      "budget": 14,
+      "runs": [
+        {
+          "r": 11,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 1
+        },
+        {
+          "r": 12,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 0
+        },
+        {
+          "r": 13,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 1487
+        },
+        {
+          "r": 14,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 2732266
+        }
+      ],
+      "status": "NO_SOLUTION_UP_TO_RMAX"
+    },
+    {
+      "record": 542,
+      "u": 30,
+      "budget": 14,
+      "runs": [
+        {
+          "r": 11,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 1
+        },
+        {
+          "r": 12,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 0
+        },
+        {
+          "r": 13,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 12
+        },
+        {
+          "r": 14,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 23414
+        }
+      ],
+      "status": "NO_SOLUTION_UP_TO_RMAX"
+    },
+    {
+      "record": 543,
+      "u": 31,
+      "budget": 14,
+      "runs": [
+        {
+          "r": 11,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 1
+        },
+        {
+          "r": 12,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 0
+        },
+        {
+          "r": 13,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 96
+        },
+        {
+          "r": 14,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 214566
+        }
+      ],
+      "status": "NO_SOLUTION_UP_TO_RMAX"
+    },
+    {
+      "record": 544,
+      "u": 35,
+      "budget": 14,
+      "runs": [
+        {
+          "r": 11,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 1
+        },
+        {
+          "r": 12,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 0
+        },
+        {
+          "r": 13,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 6
+        },
+        {
+          "r": 14,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 22696
+        }
+      ],
+      "status": "NO_SOLUTION_UP_TO_RMAX"
+    },
+    {
+      "record": 545,
+      "u": 39,
+      "budget": 14,
+      "runs": [
+        {
+          "r": 11,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 1
+        },
+        {
+          "r": 12,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 0
+        },
+        {
+          "r": 13,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 0
+        },
+        {
+          "r": 14,
+          "result": "NONE_EXHAUSTED",
+          "terminalTests": 10222
+        }
+      ],
+      "status": "NO_SOLUTION_UP_TO_RMAX"
+    }
+  ]
+}

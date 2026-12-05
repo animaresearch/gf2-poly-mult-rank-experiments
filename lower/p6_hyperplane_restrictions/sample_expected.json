@@ -1,0 +1,31 @@
+{
+  "orbits": 15,
+  "orbit_members": 63,
+  "record": 531,
+  "n": 6,
+  "u": 1,
+  "rmax": 13,
+  "status": "NO_SOLUTION_UP_TO_RMAX",
+  "runs": [
+    {
+      "r": 10,
+      "result": "NONE_EXHAUSTED",
+      "terminalTests": 1
+    },
+    {
+      "r": 11,
+      "result": "NONE_EXHAUSTED",
+      "terminalTests": 0
+    },
+    {
+      "r": 12,
+      "result": "NONE_EXHAUSTED",
+      "terminalTests": 13
+    },
+    {
+      "r": 13,
+      "result": "NONE_EXHAUSTED",
+      "terminalTests": 42269
+    }
+  ]
+}
