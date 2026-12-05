@@ -1,0 +1,35 @@
+File freeze: 2026-12-05 10:51:00 +09:00
+PUBLIC REPRODUCTION MANIFEST
+All paths are relative. This file is excluded from its own digest.
+
+p5_rank12_reproduction/compare.cjs | 673 bytes | 084e0fefb0d64684b66c3107697aa2429bcd44e1f9e9ccdd32f3be32e75af3c4
+p5_rank12_reproduction/decomposition.json | 649 bytes | 67ce48d1a9d7ec39bcaa4222ee10539e15a40f5f45a49de8807af554afbcf91e
+p5_rank12_reproduction/enumerate_a.js | 9932 bytes | a01f0514fdb056c0ff3bea934099b1f2bfb8e3d7ecbdc321e9a87fa2e66635b0
+p5_rank12_reproduction/enumerate_b.cjs | 36588 bytes | 5544c8ae27a1ac7ba81274bc615cc44c2e8562d70a7fb73b9a8ce503b372682e
+p5_rank12_reproduction/README.md | 1296 bytes | 46b2ff4f019050c9029e8290ae6394d7aea4f10cd813a7c8d1b00a10bbf86d58
+p5_rank12_reproduction/sample_expected.json | 150 bytes | 135432dd041930dd45a7129f16f0d318f3d6e924562c2ef9bd37b27c52ff962e
+p5_rank12_reproduction/summary.json | 200 bytes | 6d07687b1af9005bc204e0acce41754322a711d0c1d6e0dd437c3442cb36a0ab
+p5_rank12_reproduction/verification.json | 284 bytes | d41b087b2ffddea4a7ca6bf059d18d7b1fb6519963bae6e58127caea91ea78ea
+p5_rank12_reproduction/verify.js | 1254 bytes | e46e950633f2f3a58fe2a5fa876f56a005a552e7f028d9bec2c185894ad6c62d
+p6_hyperplane_restrictions/compare_sample.cjs | 1874 bytes | 7a24baee72359e8540c393b147c6c24b391ac23f86c12c33debe91a8ea77a9e7
+p6_hyperplane_restrictions/enumerate.cjs | 12478 bytes | 24f66636a6280cfbbdc6b12358512679605848c98cc88718b7fe5a2c0a07c3ed
+p6_hyperplane_restrictions/negative_tests.cjs | 2118 bytes | 4932cf44e4af8a6247526ad7b36d91f2bb188925d0ef49dc32bd67245311a755
+p6_hyperplane_restrictions/README.md | 2475 bytes | 3e0306c5f4417d6374d1429dca045f456ff27da80467f7183ef9a73df68a6b7f
+p6_hyperplane_restrictions/sample_expected.json | 500 bytes | 81e6a9120dab0f521852b25b1adea4d57410f31f6becd5ae3ffe44f57094e3b3
+p6_hyperplane_restrictions/summary.json | 9085 bytes | 6d0516d2faedf325556c5e380b2bd3888f5107a5e61e0fe2af8c1f3b72702d6c
+p6_r16_cut_measurement/README.md | 1380 bytes | 24fc1aa3cdc1d5cfe4efadcb0186cc9b3909870ed6bf5c16005690bbf16423a0
+p6_r16_cut_measurement/summary.json | 1247 bytes | cbaaa0da4e52ed4d363206470be704efaa0f4e129b5edf04846bd67c30dcb573
+p7_profile0_reproduction/compare.cjs | 5049 bytes | 93d3533936bb8149c02d47b9f0fff185496b36d9e318fa11788c44791a584dd9
+p7_profile0_reproduction/enumerate_a.js | 3337 bytes | 19343c0e4bc85e8d1a5bd7b3f6cdb010154ee1dea600735e7b5d0f01126ac770
+p7_profile0_reproduction/enumerate_b.cjs | 17716 bytes | 75dba85b79c1273721154b4f109a0412d200687ae2a32c7b42f47ef638da0e10
+p7_profile0_reproduction/negative_tests.cjs | 1750 bytes | 0d8690f2bdb18771eb8f8821052b15ce3d38583e791afd923830d8f2c7c61fdf
+p7_profile0_reproduction/p7_cover_a_v2.js | 4950 bytes | 6fc15c84bd494472d87ae37b2943064a2fd2d10355a0c86005d2a849a1ed3c7e
+p7_profile0_reproduction/README.md | 2808 bytes | 9605425477e8df0f278fc56501ce14a446d7bdaa930fed5960b78a0a80dd9a65
+p7_profile0_reproduction/summary.json | 206 bytes | b7a3391cbd34ef064a9b43953cdbca33730ee46de1ec971cee52cff083772928
+README.md | 808 bytes | 0b7cbc8dbef21855c6191b813f83851f5d71fe66e385ffff400652aa82945bac
+
+Clean-room verification:
+P6 orbit and representative sample: normalized output matches the reference digest. Altered marker, enumerator digest, record, dimensions, budget, completion status, level, terminal count and orbit count are rejected; a time limit returns status 2.
+P7 both implementations: all 127 partner results agree with the independently supplied data; normalized output matches the reference digest. Duplicate partners, omitted partners, altered verdicts and altered input are rejected.
+P6 measurement: no new execution; its inputs and large programs are not packaged.
+Scan: 0
