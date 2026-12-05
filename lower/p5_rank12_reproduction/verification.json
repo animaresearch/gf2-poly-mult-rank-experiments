@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "n": 5,
+  "r": 13,
+  "term_count": 13,
+  "equations_checked": 225,
+  "failures": [],
+  "input_sha256": "67ce48d1a9d7ec39bcaa4222ee10539e15a40f5f45a49de8807af554afbcf91e",
+  "verifier_sha256": "e46e950633f2f3a58fe2a5fa876f56a005a552e7f028d9bec2c185894ad6c62d"
+}
