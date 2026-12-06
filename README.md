@@ -1,6 +1,15 @@
 # Binary polynomial multiplication: reproducible upper-bound witnesses
 
 This repository contains three 26-term bilinear decompositions of the full product of two binary polynomials with eight coefficients. Each term `[u,v,w]` represents `(u·a)(v·b)w` over GF(2), with bit 0 corresponding to degree 0. The output has 15 coefficients. `w09`, `w12` and `t10_k26` are the local witnesses; none is presented as a world first.
+
+### Research index
+
+- **Latest P7:** [Research notes](lower/p7_anchored_rings_20261206/p7_anchored_rings_20261206/README.md) and [reproduction ZIP](lower/p7_anchored_rings_20261206/p7_anchored_rings_20261206/p7-reproduction-20261206.zip). The work excludes 256 fixed bases in a restricted subfamily; these exclusions do not settle the unrestricted 21-term case.
+- **P8:** [Quick-start test](scripts/test.js), [certificates](certificates/README.md), and [local replacement](local_replacement/README.md).
+- **P3 and P5:** [P3](p3/README.md) and [P5 rank-12 reproduction](lower/p5_rank12_reproduction/README.md).
+- **P6:** [Hyperplane restrictions](lower/p6_hyperplane_restrictions/README.md) and [R16 cut measurement](lower/p6_r16_cut_measurement/README.md).
+- **Earlier P7:** [Profile 0 reproduction](lower/p7_profile0_reproduction/README.md), a restricted-profile result rather than a general bound.
+
 ## Contents
 
 - [Eight-coefficient witnesses and offline checks](#quick-start).
