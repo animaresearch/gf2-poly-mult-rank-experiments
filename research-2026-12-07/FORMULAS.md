@@ -225,7 +225,7 @@ The following three 26-product witnesses are included in [the P8 witness data](p
 
 ## Reproduce the tensor checks
 
-Save this file as `FORMULAS.md` alongside the `p7/` and `p8/` directories. The following self-contained Node.js command reads the actual tables above, checks their term counts and mask ranges, and tests every tensor coefficient: 7×7×13 = 637 bits for P7 and 8×8×15 = 960 bits for each P8 witness. Zero mismatches proves each identity by bilinearity, without relying on the historical search results. No network or packages are required.
+Save this file as `FORMULAS.md` alongside the `p7/` and `p8/` directories. The following self-contained Node.js command reads the actual tables above, checks their term counts and mask ranges, and tests every tensor coefficient: 7×7×13 = 637 bits for P7 and 8×8×15 = 960 bits for each P8 witness. Zero mismatches proves each identity by bilinearity, without relying on the historical search results. No network or packages are required. The example uses a POSIX shell. In PowerShell, save the JavaScript between the `node` and `NODE` lines as `verify-formulas.cjs` in the same directory and run `node verify-formulas.cjs`.
 
 ```sh
 node - <<'NODE'
