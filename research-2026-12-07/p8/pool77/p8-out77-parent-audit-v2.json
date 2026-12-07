@@ -1,0 +1,447 @@
+{
+  "pool": 77,
+  "wRank": 32,
+  "quotientRank": 9,
+  "relation": 519,
+  "explicitReplacementCertificates": [
+    {
+      "group": 0,
+      "indices": [
+        0,
+        17
+      ],
+      "replacements": [
+        [
+          43,
+          40
+        ]
+      ]
+    },
+    {
+      "group": 1,
+      "indices": [
+        1,
+        16
+      ],
+      "replacements": [
+        [
+          43,
+          40
+        ]
+      ]
+    },
+    {
+      "group": 2,
+      "indices": [
+        2,
+        15
+      ],
+      "replacements": [
+        [
+          33,
+          5
+        ]
+      ]
+    },
+    {
+      "group": 3,
+      "indices": [
+        3,
+        23
+      ],
+      "replacements": [
+        [
+          50,
+          46
+        ]
+      ]
+    },
+    {
+      "group": 4,
+      "indices": [
+        4,
+        18
+      ],
+      "replacements": [
+        [
+          50,
+          46
+        ]
+      ]
+    },
+    {
+      "group": 5,
+      "indices": [
+        5,
+        9
+      ],
+      "replacements": [
+        [
+          47,
+          21
+        ]
+      ]
+    },
+    {
+      "group": 5,
+      "indices": [
+        8,
+        9
+      ],
+      "replacements": [
+        [
+          27
+        ]
+      ]
+    },
+    {
+      "group": 5,
+      "indices": [
+        5,
+        8,
+        9
+      ],
+      "replacements": [
+        [
+          47,
+          27,
+          21
+        ],
+        [
+          47,
+          21
+        ]
+      ]
+    },
+    {
+      "group": 5,
+      "indices": [
+        5,
+        20
+      ],
+      "replacements": [
+        [
+          27
+        ]
+      ]
+    },
+    {
+      "group": 5,
+      "indices": [
+        8,
+        20
+      ],
+      "replacements": [
+        [
+          47,
+          21
+        ]
+      ]
+    },
+    {
+      "group": 5,
+      "indices": [
+        5,
+        8,
+        20
+      ],
+      "replacements": [
+        [
+          47,
+          27,
+          21
+        ],
+        [
+          27
+        ]
+      ]
+    },
+    {
+      "group": 5,
+      "indices": [
+        5,
+        9,
+        20
+      ],
+      "replacements": [
+        [
+          47,
+          21
+        ],
+        [
+          27
+        ]
+      ]
+    },
+    {
+      "group": 5,
+      "indices": [
+        8,
+        9,
+        20
+      ],
+      "replacements": [
+        [
+          27
+        ],
+        [
+          47,
+          21
+        ]
+      ]
+    },
+    {
+      "group": 5,
+      "indices": [
+        5,
+        8,
+        9,
+        20
+      ],
+      "replacements": [
+        [
+          47,
+          27,
+          21
+        ],
+        [
+          47,
+          21
+        ],
+        [
+          27
+        ]
+      ]
+    },
+    {
+      "group": 6,
+      "indices": [
+        6,
+        10
+      ],
+      "replacements": [
+        [
+          47
+        ]
+      ]
+    },
+    {
+      "group": 6,
+      "indices": [
+        10,
+        19
+      ],
+      "replacements": [
+        [
+          28,
+          22
+        ]
+      ]
+    },
+    {
+      "group": 6,
+      "indices": [
+        6,
+        10,
+        19
+      ],
+      "replacements": [
+        [
+          47
+        ],
+        [
+          47,
+          28,
+          22
+        ]
+      ]
+    },
+    {
+      "group": 6,
+      "indices": [
+        6,
+        21
+      ],
+      "replacements": [
+        [
+          28,
+          22
+        ]
+      ]
+    },
+    {
+      "group": 6,
+      "indices": [
+        6,
+        10,
+        21
+      ],
+      "replacements": [
+        [
+          47
+        ],
+        [
+          28,
+          22
+        ]
+      ]
+    },
+    {
+      "group": 6,
+      "indices": [
+        19,
+        21
+      ],
+      "replacements": [
+        [
+          47
+        ]
+      ]
+    },
+    {
+      "group": 6,
+      "indices": [
+        6,
+        19,
+        21
+      ],
+      "replacements": [
+        [
+          47,
+          28,
+          22
+        ],
+        [
+          28,
+          22
+        ]
+      ]
+    },
+    {
+      "group": 6,
+      "indices": [
+        10,
+        19,
+        21
+      ],
+      "replacements": [
+        [
+          28,
+          22
+        ],
+        [
+          47,
+          28,
+          22
+        ]
+      ]
+    },
+    {
+      "group": 6,
+      "indices": [
+        6,
+        10,
+        19,
+        21
+      ],
+      "replacements": [
+        [
+          47
+        ],
+        [
+          47,
+          28,
+          22
+        ],
+        [
+          28,
+          22
+        ]
+      ]
+    },
+    {
+      "group": 7,
+      "indices": [
+        7,
+        12
+      ],
+      "replacements": [
+        [
+          49,
+          24
+        ]
+      ]
+    },
+    {
+      "group": 8,
+      "indices": [
+        11,
+        22
+      ],
+      "replacements": [
+        [
+          49,
+          24
+        ]
+      ]
+    },
+    {
+      "group": 9,
+      "indices": [
+        13,
+        14
+      ],
+      "replacements": [
+        [
+          33,
+          5
+        ]
+      ]
+    }
+  ],
+  "minimumCasesCovered": 737,
+  "coverageHistogram": {
+    "A02": 2,
+    "A01": 2,
+    "A05": 4,
+    "A07": 4,
+    "A20": 8,
+    "A19": 8,
+    "A33": 16,
+    "A06": 4,
+    "A18": 8,
+    "A17": 8,
+    "A34": 16,
+    "A11": 10,
+    "A28": 20,
+    "A27": 20,
+    "A38": 40,
+    "A04": 4,
+    "A15": 8,
+    "A13": 8,
+    "A29": 16,
+    "A03": 4,
+    "A14": 8,
+    "A12": 8,
+    "A30": 16,
+    "A08": 10,
+    "A22": 20,
+    "A21": 20,
+    "A35": 40,
+    "A10": 10,
+    "A26": 20,
+    "A24": 20,
+    "A36": 40,
+    "A09": 10,
+    "A25": 20,
+    "A23": 20,
+    "A37": 40,
+    "A16": 25,
+    "A32": 50,
+    "A31": 50,
+    "A39": 100
+  },
+  "cases": 39,
+  "newCases": 37,
+  "allLiftVectorsAndRanksChecked": true
+}
