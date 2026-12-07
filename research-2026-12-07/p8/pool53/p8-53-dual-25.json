@@ -1,0 +1,35 @@
+{
+  "version": "p8-53-dual-v1",
+  "inputSha": "a21210a73f1ea11e6f2c473763461d1bbc53a60284cd1025eb143439a598255f",
+  "codeSha": "dce1bd518e1387fb5491ebc42d879780c0311bd435f02a778b9da905c1d0f63c",
+  "poolSha": "d105439fc3c570a6576965d610a7a590e43447768308458258d8eb7592c7614c",
+  "dim": 32,
+  "pool": 53,
+  "limit": 25,
+  "need": 7,
+  "rootNormals": 5744,
+  "sizeEligibleNormals": 106294,
+  "status": "NO",
+  "nextRoot": 5744,
+  "stats": {
+    "checks": 0,
+    "visits": 95970,
+    "leaves": 83912,
+    "split": 0,
+    "small": 0,
+    "duplicates": 0,
+    "nodesByDepth": [
+      0,
+      5618,
+      74808,
+      14529,
+      930,
+      83,
+      1,
+      1
+    ],
+    "rankBoundDrops": 11207,
+    "densityDrops": 851
+  },
+  "witness": null
+}

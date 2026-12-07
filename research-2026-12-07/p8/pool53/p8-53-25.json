@@ -1,0 +1,23 @@
+{
+  "version": "p8-53-v1",
+  "inputSha": "a21210a73f1ea11e6f2c473763461d1bbc53a60284cd1025eb143439a598255f",
+  "codeSha": "61eb4a281ca73ff002f96cdead776c172e89942493daea65d11cd677bfd9d8ac",
+  "poolSha": "d105439fc3c570a6576965d610a7a590e43447768308458258d8eb7592c7614c",
+  "dim": 32,
+  "pool": 53,
+  "limit": 25,
+  "totalRoot": 131071,
+  "status": "NO",
+  "nextRoot": 131072,
+  "excludedLo": -404750336,
+  "excludedHi": 127097,
+  "stats": {
+    "checks": 1367942065,
+    "visits": 43966138,
+    "leaves": 43922027,
+    "split": 44111,
+    "small": 1323796575,
+    "duplicates": 179353
+  },
+  "witness": null
+}
