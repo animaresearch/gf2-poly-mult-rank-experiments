@@ -1,0 +1,34 @@
+{
+  "trial": "P8 four fixed 26-term seeds, one 2-term flip, one deleted column, all output weights free",
+  "detail": [
+    {
+      "name": "t10_k26",
+      "flips": 4,
+      "outside": 4,
+      "tested": 104
+    },
+    {
+      "name": "w12",
+      "flips": 4,
+      "outside": 4,
+      "tested": 104
+    },
+    {
+      "name": "w09",
+      "flips": 2,
+      "outside": 2,
+      "tested": 52
+    },
+    {
+      "name": "dual26",
+      "flips": 4,
+      "outside": 4,
+      "tested": 104
+    }
+  ],
+  "count": 364,
+  "success": [],
+  "rankDropFlags": 0,
+  "positiveControl": "remove redundant 27th column: PASS",
+  "negativeControl": "remove first column of an original 26: NO"
+}
