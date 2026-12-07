@@ -1,0 +1,354 @@
+{
+  "inputSha256": "ff8c4cabed6c26141fd01db4693d9f5bcff93ea20e38e563f25bb5364b0cbb96",
+  "codeSha256": "633810479c779b686437a2281a8ff0b53d755fc0f1f9f2b2334c6c45d1482f90",
+  "handles": 14,
+  "representedSelections": 56,
+  "results": [
+    {
+      "inputSha256": "ff8c4cabed6c26141fd01db4693d9f5bcff93ea20e38e563f25bb5364b0cbb96",
+      "codeSha256": "633810479c779b686437a2281a8ff0b53d755fc0f1f9f2b2334c6c45d1482f90",
+      "index": 0,
+      "lift": [
+        "ac00ac00acab0707"
+      ],
+      "e": 1,
+      "sd": 16,
+      "dim": 32,
+      "q": 16,
+      "need": 10,
+      "normals": 4888,
+      "threshold": 21,
+      "status": "NO",
+      "nextRoot": 4888,
+      "stats": {
+        "visits": 13103,
+        "small": 0,
+        "leaves": 8109,
+        "rankDrops": 4848,
+        "densityDrops": 147
+      }
+    },
+    {
+      "inputSha256": "ff8c4cabed6c26141fd01db4693d9f5bcff93ea20e38e563f25bb5364b0cbb96",
+      "codeSha256": "633810479c779b686437a2281a8ff0b53d755fc0f1f9f2b2334c6c45d1482f90",
+      "index": 1,
+      "lift": [
+        "0d000d00a1a607ab"
+      ],
+      "e": 1,
+      "sd": 16,
+      "dim": 32,
+      "q": 16,
+      "need": 10,
+      "normals": 5351,
+      "threshold": 21,
+      "status": "NO",
+      "nextRoot": 5351,
+      "stats": {
+        "visits": 18560,
+        "small": 0,
+        "leaves": 12042,
+        "rankDrops": 6318,
+        "densityDrops": 201
+      }
+    },
+    {
+      "inputSha256": "ff8c4cabed6c26141fd01db4693d9f5bcff93ea20e38e563f25bb5364b0cbb96",
+      "codeSha256": "633810479c779b686437a2281a8ff0b53d755fc0f1f9f2b2334c6c45d1482f90",
+      "index": 2,
+      "lift": [
+        "ab07ac00ab66cdca"
+      ],
+      "e": 1,
+      "sd": 16,
+      "dim": 32,
+      "q": 16,
+      "need": 10,
+      "normals": 4631,
+      "threshold": 21,
+      "status": "NO",
+      "nextRoot": 4631,
+      "stats": {
+        "visits": 11092,
+        "small": 0,
+        "leaves": 6680,
+        "rankDrops": 4277,
+        "densityDrops": 136
+      }
+    },
+    {
+      "inputSha256": "ff8c4cabed6c26141fd01db4693d9f5bcff93ea20e38e563f25bb5364b0cbb96",
+      "codeSha256": "633810479c779b686437a2281a8ff0b53d755fc0f1f9f2b2334c6c45d1482f90",
+      "index": 3,
+      "lift": [
+        "0a070d00a66bcd66"
+      ],
+      "e": 1,
+      "sd": 16,
+      "dim": 32,
+      "q": 16,
+      "need": 10,
+      "normals": 5170,
+      "threshold": 21,
+      "status": "NO",
+      "nextRoot": 5170,
+      "stats": {
+        "visits": 16525,
+        "small": 0,
+        "leaves": 10126,
+        "rankDrops": 6146,
+        "densityDrops": 254
+      }
+    },
+    {
+      "inputSha256": "ff8c4cabed6c26141fd01db4693d9f5bcff93ea20e38e563f25bb5364b0cbb96",
+      "codeSha256": "633810479c779b686437a2281a8ff0b53d755fc0f1f9f2b2334c6c45d1482f90",
+      "index": 4,
+      "lift": [
+        "0707000007cdcacd",
+        "6080800000000000"
+      ],
+      "e": 2,
+      "sd": 17,
+      "dim": 32,
+      "q": 15,
+      "need": 9,
+      "normals": 4196,
+      "threshold": 21,
+      "status": "NO",
+      "nextRoot": 4196,
+      "stats": {
+        "visits": 22004,
+        "small": 0,
+        "leaves": 15554,
+        "rankDrops": 6162,
+        "densityDrops": 289
+      }
+    },
+    {
+      "inputSha256": "ff8c4cabed6c26141fd01db4693d9f5bcff93ea20e38e563f25bb5364b0cbb96",
+      "codeSha256": "633810479c779b686437a2281a8ff0b53d755fc0f1f9f2b2334c6c45d1482f90",
+      "index": 5,
+      "lift": [
+        "0707000007cdcacd",
+        "6585850000e000e0"
+      ],
+      "e": 2,
+      "sd": 17,
+      "dim": 32,
+      "q": 15,
+      "need": 9,
+      "normals": 2356,
+      "threshold": 21,
+      "status": "NO",
+      "nextRoot": 2356,
+      "stats": {
+        "visits": 6649,
+        "small": 0,
+        "leaves": 3916,
+        "rankDrops": 2516,
+        "densityDrops": 218
+      }
+    },
+    {
+      "inputSha256": "ff8c4cabed6c26141fd01db4693d9f5bcff93ea20e38e563f25bb5364b0cbb96",
+      "codeSha256": "633810479c779b686437a2281a8ff0b53d755fc0f1f9f2b2334c6c45d1482f90",
+      "index": 6,
+      "lift": [
+        "6080800000000000",
+        "a100a1000d0d00ac"
+      ],
+      "e": 2,
+      "sd": 17,
+      "dim": 32,
+      "q": 15,
+      "need": 9,
+      "normals": 4457,
+      "threshold": 21,
+      "status": "NO",
+      "nextRoot": 4457,
+      "stats": {
+        "visits": 20144,
+        "small": 0,
+        "leaves": 14500,
+        "rankDrops": 5506,
+        "densityDrops": 139
+      }
+    },
+    {
+      "inputSha256": "ff8c4cabed6c26141fd01db4693d9f5bcff93ea20e38e563f25bb5364b0cbb96",
+      "codeSha256": "633810479c779b686437a2281a8ff0b53d755fc0f1f9f2b2334c6c45d1482f90",
+      "index": 7,
+      "lift": [
+        "6585850000e000e0",
+        "a100a1000d0d00ac"
+      ],
+      "e": 2,
+      "sd": 17,
+      "dim": 32,
+      "q": 15,
+      "need": 9,
+      "normals": 2548,
+      "threshold": 21,
+      "status": "NO",
+      "nextRoot": 2548,
+      "stats": {
+        "visits": 6783,
+        "small": 0,
+        "leaves": 3695,
+        "rankDrops": 2941,
+        "densityDrops": 148
+      }
+    },
+    {
+      "inputSha256": "ff8c4cabed6c26141fd01db4693d9f5bcff93ea20e38e563f25bb5364b0cbb96",
+      "codeSha256": "633810479c779b686437a2281a8ff0b53d755fc0f1f9f2b2334c6c45d1482f90",
+      "index": 8,
+      "lift": [
+        "2626fb2626ddfb26",
+        "6080800000000000"
+      ],
+      "e": 2,
+      "sd": 17,
+      "dim": 32,
+      "q": 15,
+      "need": 9,
+      "normals": 3713,
+      "threshold": 21,
+      "status": "NO",
+      "nextRoot": 3713,
+      "stats": {
+        "visits": 17557,
+        "small": 0,
+        "leaves": 11643,
+        "rankDrops": 5609,
+        "densityDrops": 306
+      }
+    },
+    {
+      "inputSha256": "ff8c4cabed6c26141fd01db4693d9f5bcff93ea20e38e563f25bb5364b0cbb96",
+      "codeSha256": "633810479c779b686437a2281a8ff0b53d755fc0f1f9f2b2334c6c45d1482f90",
+      "index": 9,
+      "lift": [
+        "2626fb2626ddfb26",
+        "6585850000e000e0"
+      ],
+      "e": 2,
+      "sd": 17,
+      "dim": 32,
+      "q": 15,
+      "need": 9,
+      "normals": 2110,
+      "threshold": 21,
+      "status": "NO",
+      "nextRoot": 2110,
+      "stats": {
+        "visits": 3715,
+        "small": 0,
+        "leaves": 1591,
+        "rankDrops": 1997,
+        "densityDrops": 128
+      }
+    },
+    {
+      "inputSha256": "ff8c4cabed6c26141fd01db4693d9f5bcff93ea20e38e563f25bb5364b0cbb96",
+      "codeSha256": "633810479c779b686437a2281a8ff0b53d755fc0f1f9f2b2334c6c45d1482f90",
+      "index": 10,
+      "lift": [
+        "6080800000000000",
+        "6585850000e000e0"
+      ],
+      "e": 2,
+      "sd": 17,
+      "dim": 32,
+      "q": 15,
+      "need": 9,
+      "normals": 4693,
+      "threshold": 21,
+      "status": "NO",
+      "nextRoot": 4693,
+      "stats": {
+        "visits": 24237,
+        "small": 0,
+        "leaves": 17931,
+        "rankDrops": 6185,
+        "densityDrops": 122
+      }
+    },
+    {
+      "inputSha256": "ff8c4cabed6c26141fd01db4693d9f5bcff93ea20e38e563f25bb5364b0cbb96",
+      "codeSha256": "633810479c779b686437a2281a8ff0b53d755fc0f1f9f2b2334c6c45d1482f90",
+      "index": 11,
+      "lift": [
+        "6080800000000000",
+        "8565650000e000e0"
+      ],
+      "e": 2,
+      "sd": 17,
+      "dim": 32,
+      "q": 15,
+      "need": 9,
+      "normals": 3852,
+      "threshold": 21,
+      "status": "NO",
+      "nextRoot": 3852,
+      "stats": {
+        "visits": 20768,
+        "small": 0,
+        "leaves": 13900,
+        "rankDrops": 6533,
+        "densityDrops": 336
+      }
+    },
+    {
+      "inputSha256": "ff8c4cabed6c26141fd01db4693d9f5bcff93ea20e38e563f25bb5364b0cbb96",
+      "codeSha256": "633810479c779b686437a2281a8ff0b53d755fc0f1f9f2b2334c6c45d1482f90",
+      "index": 12,
+      "lift": [
+        "6080800000000000",
+        "f79e9ef769f7f79e"
+      ],
+      "e": 2,
+      "sd": 17,
+      "dim": 32,
+      "q": 15,
+      "need": 9,
+      "normals": 4162,
+      "threshold": 21,
+      "status": "NO",
+      "nextRoot": 4162,
+      "stats": {
+        "visits": 38730,
+        "small": 0,
+        "leaves": 25926,
+        "rankDrops": 11167,
+        "densityDrops": 1638
+      }
+    },
+    {
+      "inputSha256": "ff8c4cabed6c26141fd01db4693d9f5bcff93ea20e38e563f25bb5364b0cbb96",
+      "codeSha256": "633810479c779b686437a2281a8ff0b53d755fc0f1f9f2b2334c6c45d1482f90",
+      "index": 13,
+      "lift": [
+        "6585850000e000e0",
+        "f79e9ef769f7f79e"
+      ],
+      "e": 2,
+      "sd": 17,
+      "dim": 32,
+      "q": 15,
+      "need": 9,
+      "normals": 2337,
+      "threshold": 21,
+      "status": "NO",
+      "nextRoot": 2337,
+      "stats": {
+        "visits": 6903,
+        "small": 0,
+        "leaves": 3927,
+        "rankDrops": 2720,
+        "densityDrops": 257
+      }
+    }
+  ]
+}

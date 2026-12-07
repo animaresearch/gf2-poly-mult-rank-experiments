@@ -1,0 +1,25 @@
+{
+  "inputSha256": "ff8c4cabed6c26141fd01db4693d9f5bcff93ea20e38e563f25bb5364b0cbb96",
+  "codeSha256": "633810479c779b686437a2281a8ff0b53d755fc0f1f9f2b2334c6c45d1482f90",
+  "index": 12,
+  "lift": [
+    "6080800000000000",
+    "f79e9ef769f7f79e"
+  ],
+  "e": 2,
+  "sd": 17,
+  "dim": 32,
+  "q": 15,
+  "need": 9,
+  "normals": 4162,
+  "threshold": 21,
+  "status": "NO",
+  "nextRoot": 4162,
+  "stats": {
+    "visits": 38730,
+    "small": 0,
+    "leaves": 25926,
+    "rankDrops": 11167,
+    "densityDrops": 1638
+  }
+}
