@@ -1,0 +1,7 @@
+{
+  "cases": 1200,
+  "trueCases": 671,
+  "falseCases": 529,
+  "disagreements": 0,
+  "independent": "explicit XOR span for each subset"
+}

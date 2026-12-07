@@ -1,0 +1,36 @@
+{
+  "inputSHA256": "487cf63a5217f06ed153fa39f188f076b852e47e3cd3fec1882e2a3f5e021b71",
+  "codeSHA256": "c10509cfc392f343a7b30a459a31f264f2270056439efee9b915a930f50c1734",
+  "depth": 3,
+  "budget": 25,
+  "start": 75750,
+  "next": 229052,
+  "rangeEnd": 229052,
+  "totalBlocks": 229052,
+  "perSeedBeforeCrossDedup": {
+    "w12": 229052
+  },
+  "checks": {
+    "yes": 0,
+    "no": 153302
+  },
+  "hist": {
+    "30": 74653,
+    "31": 39597,
+    "32": 25914,
+    "33": 10174,
+    "34": 2193,
+    "35": 349,
+    "36": 265,
+    "37": 41,
+    "38": 104,
+    "39": 11,
+    "40": 1
+  },
+  "yes": [],
+  "sums": {
+    "nodes": 7639082,
+    "contradiction": 9751529
+  },
+  "elapsedMs": 10247
+}
