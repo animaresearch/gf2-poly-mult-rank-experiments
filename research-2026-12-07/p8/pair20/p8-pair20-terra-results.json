@@ -1,0 +1,206 @@
+{
+  "inputSha": "3badfd484d8aeef101c022bc219ae510026174e26749e14fee44b8ba23d4a035",
+  "codeSha": "e0bb0b5a9e230e3250086c6cdc89583ece7f7e42771a4b0083fe92e0b8460de0",
+  "results": [
+    {
+      "inputSha": "3badfd484d8aeef101c022bc219ae510026174e26749e14fee44b8ba23d4a035",
+      "codeSha": "e0bb0b5a9e230e3250086c6cdc89583ece7f7e42771a4b0083fe92e0b8460de0",
+      "hex": "0707000007cdcacd",
+      "sd": 16,
+      "dim": 32,
+      "q": 16,
+      "need": 8,
+      "normals": 3604,
+      "eligible": 60254,
+      "status": "NO",
+      "nextRoot": 3604,
+      "stats": {
+        "visits": 54048,
+        "small": 0,
+        "leaves": 44618,
+        "rankDrops": 8830,
+        "densityDrops": 601
+      }
+    },
+    {
+      "inputSha": "3badfd484d8aeef101c022bc219ae510026174e26749e14fee44b8ba23d4a035",
+      "codeSha": "e0bb0b5a9e230e3250086c6cdc89583ece7f7e42771a4b0083fe92e0b8460de0",
+      "hex": "2626fb2626ddfb26",
+      "sd": 16,
+      "dim": 32,
+      "q": 16,
+      "need": 8,
+      "normals": 3175,
+      "eligible": 60263,
+      "status": "NO",
+      "nextRoot": 3175,
+      "stats": {
+        "visits": 39936,
+        "small": 0,
+        "leaves": 32096,
+        "rankDrops": 7215,
+        "densityDrops": 626
+      }
+    },
+    {
+      "inputSha": "3badfd484d8aeef101c022bc219ae510026174e26749e14fee44b8ba23d4a035",
+      "codeSha": "e0bb0b5a9e230e3250086c6cdc89583ece7f7e42771a4b0083fe92e0b8460de0",
+      "hex": "6080800000000000",
+      "sd": 16,
+      "dim": 32,
+      "q": 16,
+      "need": 8,
+      "normals": 6677,
+      "eligible": 62878,
+      "status": "NO",
+      "nextRoot": 6677,
+      "stats": {
+        "visits": 139967,
+        "small": 0,
+        "leaves": 125178,
+        "rankDrops": 13717,
+        "densityDrops": 1073
+      }
+    },
+    {
+      "inputSha": "3badfd484d8aeef101c022bc219ae510026174e26749e14fee44b8ba23d4a035",
+      "codeSha": "e0bb0b5a9e230e3250086c6cdc89583ece7f7e42771a4b0083fe92e0b8460de0",
+      "hex": "6585850000e000e0",
+      "sd": 16,
+      "dim": 32,
+      "q": 16,
+      "need": 8,
+      "normals": 3839,
+      "eligible": 60516,
+      "status": "NO",
+      "nextRoot": 3839,
+      "stats": {
+        "visits": 53476,
+        "small": 0,
+        "leaves": 46718,
+        "rankDrops": 6296,
+        "densityDrops": 463
+      }
+    },
+    {
+      "inputSha": "3badfd484d8aeef101c022bc219ae510026174e26749e14fee44b8ba23d4a035",
+      "codeSha": "e0bb0b5a9e230e3250086c6cdc89583ece7f7e42771a4b0083fe92e0b8460de0",
+      "hex": "8000000000000000",
+      "sd": 15,
+      "dim": 32,
+      "q": 17,
+      "need": 8,
+      "normals": 5744,
+      "eligible": 121003,
+      "status": "NO",
+      "nextRoot": 5744,
+      "stats": {
+        "visits": 146164,
+        "small": 0,
+        "leaves": 133121,
+        "rankDrops": 11998,
+        "densityDrops": 1046
+      }
+    },
+    {
+      "inputSha": "3badfd484d8aeef101c022bc219ae510026174e26749e14fee44b8ba23d4a035",
+      "codeSha": "e0bb0b5a9e230e3250086c6cdc89583ece7f7e42771a4b0083fe92e0b8460de0",
+      "hex": "8565650000e000e0",
+      "sd": 16,
+      "dim": 32,
+      "q": 16,
+      "need": 8,
+      "normals": 3565,
+      "eligible": 60287,
+      "status": "NO",
+      "nextRoot": 3565,
+      "stats": {
+        "visits": 58222,
+        "small": 0,
+        "leaves": 47683,
+        "rankDrops": 9613,
+        "densityDrops": 927
+      }
+    },
+    {
+      "inputSha": "3badfd484d8aeef101c022bc219ae510026174e26749e14fee44b8ba23d4a035",
+      "codeSha": "e0bb0b5a9e230e3250086c6cdc89583ece7f7e42771a4b0083fe92e0b8460de0",
+      "hex": "a100a1000d0d00ac",
+      "sd": 16,
+      "dim": 32,
+      "q": 16,
+      "need": 8,
+      "normals": 3871,
+      "eligible": 60252,
+      "status": "NO",
+      "nextRoot": 3871,
+      "stats": {
+        "visits": 57337,
+        "small": 0,
+        "leaves": 49754,
+        "rankDrops": 7040,
+        "densityDrops": 544
+      }
+    },
+    {
+      "inputSha": "3badfd484d8aeef101c022bc219ae510026174e26749e14fee44b8ba23d4a035",
+      "codeSha": "e0bb0b5a9e230e3250086c6cdc89583ece7f7e42771a4b0083fe92e0b8460de0",
+      "hex": "e080800000000000",
+      "sd": 16,
+      "dim": 32,
+      "q": 16,
+      "need": 8,
+      "normals": 6677,
+      "eligible": 62878,
+      "status": "NO",
+      "nextRoot": 6677,
+      "stats": {
+        "visits": 139967,
+        "small": 0,
+        "leaves": 125178,
+        "rankDrops": 13717,
+        "densityDrops": 1073
+      }
+    },
+    {
+      "inputSha": "3badfd484d8aeef101c022bc219ae510026174e26749e14fee44b8ba23d4a035",
+      "codeSha": "e0bb0b5a9e230e3250086c6cdc89583ece7f7e42771a4b0083fe92e0b8460de0",
+      "hex": "e0e0e00000000000",
+      "sd": 16,
+      "dim": 32,
+      "q": 16,
+      "need": 8,
+      "normals": 3697,
+      "eligible": 61338,
+      "status": "NO",
+      "nextRoot": 3697,
+      "stats": {
+        "visits": 60505,
+        "small": 0,
+        "leaves": 52927,
+        "rankDrops": 6933,
+        "densityDrops": 646
+      }
+    },
+    {
+      "inputSha": "3badfd484d8aeef101c022bc219ae510026174e26749e14fee44b8ba23d4a035",
+      "codeSha": "e0bb0b5a9e230e3250086c6cdc89583ece7f7e42771a4b0083fe92e0b8460de0",
+      "hex": "f79e9ef769f7f79e",
+      "sd": 16,
+      "dim": 32,
+      "q": 16,
+      "need": 8,
+      "normals": 3609,
+      "eligible": 60252,
+      "status": "NO",
+      "nextRoot": 3609,
+      "stats": {
+        "visits": 82337,
+        "small": 0,
+        "leaves": 67475,
+        "rankDrops": 13352,
+        "densityDrops": 1511
+      }
+    }
+  ]
+}

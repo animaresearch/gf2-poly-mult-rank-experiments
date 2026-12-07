@@ -1,0 +1,144 @@
+{
+  "snapshot": "P8-77-EXACTLY-TWO-v1",
+  "cases": [
+    {
+      "sumHex": "0707000007cdcacd",
+      "pairs": 2,
+      "replacement": [
+        40,
+        43
+      ],
+      "completedStage": "NO_BY_BASELINE",
+      "forbiddenSingles": []
+    },
+    {
+      "sumHex": "2626fb2626ddfb26",
+      "pairs": 2,
+      "replacement": [
+        46,
+        50
+      ],
+      "completedStage": "NO_BY_BASELINE",
+      "forbiddenSingles": []
+    },
+    {
+      "sumHex": "6080800000000000",
+      "pairs": 2,
+      "replacement": null,
+      "completedStage": "PENDING_EXACT",
+      "forbiddenSingles": [
+        {
+          "i": 21,
+          "replacement": [
+            27,
+            47
+          ]
+        },
+        {
+          "i": 27,
+          "replacement": [
+            21,
+            47
+          ]
+        },
+        {
+          "i": 47,
+          "replacement": [
+            21,
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "sumHex": "6585850000e000e0",
+      "pairs": 2,
+      "replacement": null,
+      "completedStage": "PENDING_EXACT",
+      "forbiddenSingles": [
+        {
+          "i": 22,
+          "replacement": [
+            28,
+            47
+          ]
+        },
+        {
+          "i": 28,
+          "replacement": [
+            22,
+            47
+          ]
+        },
+        {
+          "i": 47,
+          "replacement": [
+            22,
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "sumHex": "8000000000000000",
+      "pairs": 2,
+      "replacement": [
+        27
+      ],
+      "completedStage": "NO_BY_BASELINE",
+      "forbiddenSingles": []
+    },
+    {
+      "sumHex": "8565650000e000e0",
+      "pairs": 2,
+      "replacement": [
+        22,
+        28
+      ],
+      "completedStage": "NO_BY_BASELINE",
+      "forbiddenSingles": []
+    },
+    {
+      "sumHex": "a100a1000d0d00ac",
+      "pairs": 2,
+      "replacement": [
+        5,
+        33
+      ],
+      "completedStage": "NO_BY_BASELINE",
+      "forbiddenSingles": []
+    },
+    {
+      "sumHex": "e080800000000000",
+      "pairs": 2,
+      "replacement": [
+        21,
+        47
+      ],
+      "completedStage": "NO_BY_BASELINE",
+      "forbiddenSingles": []
+    },
+    {
+      "sumHex": "e0e0e00000000000",
+      "pairs": 2,
+      "replacement": [
+        47
+      ],
+      "completedStage": "NO_BY_BASELINE",
+      "forbiddenSingles": []
+    },
+    {
+      "sumHex": "f79e9ef769f7f79e",
+      "pairs": 2,
+      "replacement": [
+        24,
+        49
+      ],
+      "completedStage": "NO_BY_BASELINE",
+      "forbiddenSingles": []
+    }
+  ],
+  "checkedPairs": 20,
+  "closedPairs": 16,
+  "pendingPairs": 4
+}

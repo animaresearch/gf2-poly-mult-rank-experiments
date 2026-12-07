@@ -1,0 +1,20 @@
+{
+  "inputSha": "3badfd484d8aeef101c022bc219ae510026174e26749e14fee44b8ba23d4a035",
+  "codeSha": "e0bb0b5a9e230e3250086c6cdc89583ece7f7e42771a4b0083fe92e0b8460de0",
+  "hex": "8565650000e000e0",
+  "sd": 16,
+  "dim": 32,
+  "q": 16,
+  "need": 8,
+  "normals": 3565,
+  "eligible": 60287,
+  "status": "NO",
+  "nextRoot": 3565,
+  "stats": {
+    "visits": 58222,
+    "small": 0,
+    "leaves": 47683,
+    "rankDrops": 9613,
+    "densityDrops": 927
+  }
+}
