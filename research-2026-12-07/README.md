@@ -1,7 +1,9 @@
 # Research index: 2026-12-07
 
-These packages contain bounded computational research on binary polynomial multiplication, with verification scope and reproduction instructions in the README inside each ZIP. The P8 package includes a fourth 26-multiplication witness and scoped 53- and 77-candidate work; the 185-candidate case is pending. The P7 package covers bounded work and a 22-multiplication upper bound; the global 21-term question remains unresolved.
+These files document restricted computational experiments for full binary polynomial multiplication over GF(2). The formulas, verification code, input data, and recorded runs can be opened directly on GitHub. No ZIP extraction is needed to read them.
 
-- [P7 research package](p7-research-2026-12-07.zip)
-- [P8 research package](p8-research-2026-12-07.zip)
-- [SHA-256 checksums](SHA256SUMS.txt)
+- **[Read the formulas term by term](FORMULAS.md):** two 22-product P7 constructions and four 26-product P8 constructions, with the exact input and output masks.
+- **[P7 code and data](p7/):** [scope and commands](p7/README.md), [10-to-9 check](p7/check-10to9.cjs), [quotient check](p7/check-fibers.cjs), and a separately published [reversal-symmetric formula](p7/reversal-symmetric-witness.json). The unrestricted 21-product question remains open.
+- **[P8 code and data](p8/):** [scope and commands](p8/README.md), [direct witness checker](p8/verify-witnesses.cjs), and [53 candidates](p8/pool53/), [outside pairs](p8/pair20/), [77 candidates](p8/pool77/), and [local trials and 185-candidate preparation](p8/preflight/). The reported minimum of 26 is for the specified pools only. The 185-candidate search and unrestricted 25-product question remain open.
+
+The original [P7 ZIP](p7-research-2026-12-07.zip), [P8 ZIP](p8-research-2026-12-07.zip), and [ZIP checksums](SHA256SUMS.txt) remain available unchanged. The additional reversal-symmetric P7 formula is not in the original ZIP.
