@@ -1,10 +1,13 @@
 # Binary polynomial multiplication: reproducible upper-bound witnesses
 
-This repository contains three 26-term bilinear decompositions of the full product of two binary polynomials with eight coefficients. Each term `[u,v,w]` represents `(u·a)(v·b)w` over GF(2), with bit 0 corresponding to degree 0. The output has 15 coefficients. `w09`, `w12` and `t10_k26` are the local witnesses; none is presented as a world first.
+This repository studies full binary polynomial multiplication over GF(2) through reproducible bilinear decompositions and scoped computational checks. For eight-coefficient inputs, the original quick start tests three 26-term witnesses: `w09`, `w12` and `t10_k26`. Each term `[u,v,w]` represents `(u·a)(v·b)w`, with bit 0 corresponding to degree 0; the output has 15 coefficients. A fourth 26-term witness and the latest P7 and P8 results are described in the [2026-12-07 research index](research-2026-12-07/README.md). None is presented as a world first.
 
 ### Research index
 
-- **Latest P7:** [Research notes](lower/p7_anchored_rings_20261206/p7_anchored_rings_20261206/README.md) and [reproduction ZIP](lower/p7_anchored_rings_20261206/p7_anchored_rings_20261206/p7-reproduction-20261206.zip). The work excludes 256 fixed bases in a restricted subfamily; these exclusions do not settle the unrestricted 21-term case.
+- **2026-12-07 P8:** A fourth 26-multiplication witness was checked on all 65,536 input pairs and is inequivalent to the original three under a common basis transformation with one-to-one term correspondence. The documented computation reports a minimum of 26 within its fixed 77-candidate set; the unrestricted 25-term question remains open. See the [research index](research-2026-12-07/README.md) for the verification scope and reproduction ZIP and hash guidance.
+- **2026-12-07 P7:** A 22-multiplication construction gives an upper bound; global existence of a 21-term decomposition remains open. See the [research index](research-2026-12-07/README.md) for the applicable conditions and reproduction ZIP and hash guidance.
+
+- **2026-12-06 P7:** [Research notes](lower/p7_anchored_rings_20261206/p7_anchored_rings_20261206/README.md) and [reproduction ZIP](lower/p7_anchored_rings_20261206/p7_anchored_rings_20261206/p7-reproduction-20261206.zip). The work excludes 256 fixed bases in a restricted subfamily; these exclusions do not settle the unrestricted 21-term case.
 - **P8:** [Quick-start test](scripts/test.js), [certificates](certificates/README.md), and [local replacement](local_replacement/README.md).
 - **P3 and P5:** [P3](p3/README.md) and [P5 rank-12 reproduction](lower/p5_rank12_reproduction/README.md).
 - **P6:** [Hyperplane restrictions](lower/p6_hyperplane_restrictions/README.md) and [R16 cut measurement](lower/p6_r16_cut_measurement/README.md).
