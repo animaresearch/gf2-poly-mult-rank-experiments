@@ -1,0 +1,66 @@
+{
+  "id": "P7-INTERSECTION-RECORDED",
+  "inputSha256": "fe376a253dafe521626517c261f1f2a39361fbc11e5f9b10f450696f93ac35bd",
+  "rows": [
+    {
+      "id": 244,
+      "scope": "all-first",
+      "examined": 247,
+      "oldPlusPartial": 51,
+      "fullAlso": 6,
+      "strictNew": 45,
+      "remainingAfterBothOnSample": null
+    },
+    {
+      "id": 365,
+      "scope": "all-first",
+      "examined": 247,
+      "oldPlusPartial": 86,
+      "fullAlso": 5,
+      "strictNew": 81,
+      "remainingAfterBothOnSample": null
+    },
+    {
+      "id": 1842,
+      "scope": "all-first",
+      "examined": 247,
+      "oldPlusPartial": 83,
+      "fullAlso": 7,
+      "strictNew": 76,
+      "remainingAfterBothOnSample": null
+    },
+    {
+      "id": 1842,
+      "scope": "old-local-survivors",
+      "examined": 409,
+      "oldPlusPartial": 3,
+      "fullAlso": 0,
+      "strictNew": 3,
+      "remainingAfterBothOnSample": 1
+    },
+    {
+      "id": 2027,
+      "scope": "all-first",
+      "examined": 247,
+      "oldPlusPartial": 107,
+      "fullAlso": 2,
+      "strictNew": 105,
+      "remainingAfterBothOnSample": null
+    },
+    {
+      "id": 2027,
+      "scope": "old-local-survivors",
+      "examined": 410,
+      "oldPlusPartial": 2,
+      "fullAlso": 0,
+      "strictNew": 2,
+      "remainingAfterBothOnSample": 1
+    }
+  ],
+  "firstTotal": {
+    "examined": 988,
+    "raw": 327,
+    "strict": 307
+  },
+  "pairsAll": 0
+}

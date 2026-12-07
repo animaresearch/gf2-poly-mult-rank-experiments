@@ -1,0 +1,46 @@
+{
+  "rankOne": 16129,
+  "nonzeroFibers": 15733,
+  "nonzeroFiberSizes": {
+    "1": 15355,
+    "2": 366,
+    "3": 9,
+    "4": 3
+  },
+  "zeroFiber": 3,
+  "allEqualProjectionPairs": 414,
+  "distinctPairDifferences": 15,
+  "withinFiberSpanRank": 8,
+  "hankelRankHistogram": [
+    1,
+    3,
+    12,
+    48,
+    192,
+    768,
+    3072,
+    4096
+  ],
+  "rankAtMostTwoHankelSpan": 8,
+  "witnessIdentity": {
+    "pairs": 49,
+    "bits": 637,
+    "errors": 0
+  },
+  "witness": {
+    "d": 9,
+    "qrank": 9,
+    "t": 14,
+    "dLocal": 8,
+    "upperH": 13,
+    "exactH": 13,
+    "rankAll": 22
+  },
+  "hyperplanesOfWitnessOnly": {
+    "total": 511,
+    "rejected": 511,
+    "exactNegative": 511,
+    "maxExactH": 11,
+    "notSpannedByProjectedPoints": 380
+  }
+}

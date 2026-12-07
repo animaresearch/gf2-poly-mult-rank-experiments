@@ -1,0 +1,19 @@
+{
+  "scope": "All known input masks in seven source witnesses, termwise symmetric only. Output recombination was unrestricted.",
+  "pool44": {
+    "goal": 21,
+    "pool": 44,
+    "nodes": 1571869,
+    "rankAudits": 34,
+    "success": 0,
+    "pruned": 1199492
+  },
+  "positiveControl": {
+    "goal": 22,
+    "pool": 26,
+    "nodes": 4095,
+    "rankAudits": 18,
+    "success": 3,
+    "pruned": 0
+  }
+}

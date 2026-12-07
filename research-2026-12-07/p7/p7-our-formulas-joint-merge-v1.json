@@ -1,0 +1,146 @@
+{
+  "sources": [
+    "CRT22",
+    "CRT22 reversed",
+    "5+2 XOR",
+    "forward+reverse CRT",
+    "reversal-fixed hybrid"
+  ],
+  "pool": [
+    1,
+    2,
+    3,
+    23,
+    29,
+    32,
+    39,
+    42,
+    46,
+    54,
+    57,
+    58,
+    64,
+    75,
+    78,
+    83,
+    85,
+    91,
+    92,
+    96,
+    101,
+    105,
+    109,
+    114,
+    116,
+    127
+  ],
+  "choose21": 65780,
+  "success21": 0,
+  "choose22": 14950,
+  "total22": 147,
+  "alternates": 142,
+  "best": {
+    "distance": 2,
+    "share": [
+      19,
+      20,
+      18,
+      19,
+      19
+    ],
+    "minCover": 2,
+    "terms": [
+      {
+        "u": 1,
+        "w": 1161
+      },
+      {
+        "u": 32,
+        "w": 2322
+      },
+      {
+        "u": 39,
+        "w": 350
+      },
+      {
+        "u": 42,
+        "w": 1806
+      },
+      {
+        "u": 46,
+        "w": 1602
+      },
+      {
+        "u": 54,
+        "w": 1548
+      },
+      {
+        "u": 57,
+        "w": 1430
+      },
+      {
+        "u": 58,
+        "w": 1690
+      },
+      {
+        "u": 64,
+        "w": 6966
+      },
+      {
+        "u": 75,
+        "w": 980
+      },
+      {
+        "u": 78,
+        "w": 994
+      },
+      {
+        "u": 83,
+        "w": 1400
+      },
+      {
+        "u": 85,
+        "w": 1806
+      },
+      {
+        "u": 91,
+        "w": 1290
+      },
+      {
+        "u": 92,
+        "w": 1148
+      },
+      {
+        "u": 96,
+        "w": 2322
+      },
+      {
+        "u": 101,
+        "w": 1960
+      },
+      {
+        "u": 105,
+        "w": 700
+      },
+      {
+        "u": 109,
+        "w": 774
+      },
+      {
+        "u": 114,
+        "w": 574
+      },
+      {
+        "u": 116,
+        "w": 1988
+      },
+      {
+        "u": 127,
+        "w": 762
+      }
+    ],
+    "basis": 49,
+    "full": 16384
+  },
+  "scope": "Our five existing termwise-symmetric witnesses only. Any existing input product can be chosen and all output XOR weights recomputed jointly for all 13 output coefficients."
+}

@@ -1,0 +1,215 @@
+{
+  "scope": {
+    "symmetric": "u=v for each individual product",
+    "pureCore": [
+      64,
+      1,
+      2,
+      3,
+      29
+    ],
+    "targetDim": 13,
+    "seedPlusTargetPlusCoreReduction": {
+      "ambient": 13,
+      "seed": 7,
+      "targetMax": 6
+    },
+    "oneDirection": "all 63 lines outside the seed",
+    "twoDirections": "four outside planes selected by abundance of mixed masks, not all 651"
+  },
+  "search0and1": {
+    "baseline": 127,
+    "extended": 672084,
+    "rankAudits": 150486,
+    "success": [],
+    "histogram": {
+      "7": 63284,
+      "8": 25704,
+      "9": 152989,
+      "10": 82202,
+      "11": 109314,
+      "12": 88232,
+      "13": 54404,
+      "14": 43797,
+      "15": 25130,
+      "16": 14661,
+      "17": 6040,
+      "18": 4388,
+      "19": 1690,
+      "20": 349,
+      "21": 26,
+      "22": 1
+    },
+    "maxTerms": 22
+  },
+  "search2": [
+    {
+      "members": [
+        20,
+        34,
+        54
+      ],
+      "score": 8,
+      "checked": 755904,
+      "rankAudits": 47274,
+      "successes": [],
+      "closest": 11,
+      "closestCount": 8,
+      "maxRank": 19
+    },
+    {
+      "members": [
+        26,
+        42,
+        48
+      ],
+      "score": 8,
+      "checked": 755904,
+      "rankAudits": 52053,
+      "successes": [],
+      "closest": 11,
+      "closestCount": 17,
+      "maxRank": 19
+    },
+    {
+      "members": [
+        28,
+        42,
+        54
+      ],
+      "score": 8,
+      "checked": 755904,
+      "rankAudits": 58554,
+      "successes": [],
+      "closest": 11,
+      "closestCount": 17,
+      "maxRank": 19
+    },
+    {
+      "members": [
+        31,
+        42,
+        53
+      ],
+      "score": 8,
+      "checked": 755904,
+      "rankAudits": 58445,
+      "successes": [],
+      "closest": 11,
+      "closestCount": 14,
+      "maxRank": 19
+    }
+  ],
+  "alternate": {
+    "seedSpaceCandidateCount": 24,
+    "countRank22": 42,
+    "changedCount": 2,
+    "removed": [
+      58,
+      46
+    ],
+    "added": [
+      23,
+      39
+    ],
+    "basisChecks": [
+      49,
+      49
+    ],
+    "terms": [
+      {
+        "u": 1,
+        "w": 3483
+      },
+      {
+        "u": 2,
+        "w": 2322
+      },
+      {
+        "u": 3,
+        "w": 2322
+      },
+      {
+        "u": 23,
+        "w": 3920
+      },
+      {
+        "u": 29,
+        "w": 3976
+      },
+      {
+        "u": 39,
+        "w": 1988
+      },
+      {
+        "u": 42,
+        "w": 3612
+      },
+      {
+        "u": 54,
+        "w": 1548
+      },
+      {
+        "u": 57,
+        "w": 980
+      },
+      {
+        "u": 64,
+        "w": 4644
+      },
+      {
+        "u": 75,
+        "w": 3204
+      },
+      {
+        "u": 78,
+        "w": 1400
+      },
+      {
+        "u": 83,
+        "w": 2800
+      },
+      {
+        "u": 85,
+        "w": 3612
+      },
+      {
+        "u": 91,
+        "w": 3096
+      },
+      {
+        "u": 92,
+        "w": 2860
+      },
+      {
+        "u": 101,
+        "w": 2296
+      },
+      {
+        "u": 105,
+        "w": 3380
+      },
+      {
+        "u": 109,
+        "w": 2580
+      },
+      {
+        "u": 114,
+        "w": 1148
+      },
+      {
+        "u": 116,
+        "w": 2124
+      },
+      {
+        "u": 127,
+        "w": 3048
+      }
+    ],
+    "allPairsVerified": 16384
+  },
+  "baseDirectCrossCheck": {
+    "sets": 969,
+    "successes": 0
+  }
+}

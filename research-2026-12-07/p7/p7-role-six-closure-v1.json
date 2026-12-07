@@ -1,0 +1,22 @@
+{
+  "d3": {
+    "closed": 12,
+    "planes": 3390,
+    "rankOneInspections": 193548,
+    "successful": 0
+  },
+  "d4": {
+    "closed": 3697,
+    "method": "transpose-pair reduction with target span test"
+  },
+  "d5": {
+    "closed": 101131,
+    "method": "symmetric-only exact at tight rank budget"
+  },
+  "d6": {
+    "closed": 417451,
+    "method": "rank budget"
+  },
+  "total": 522291,
+  "scope": "7 fixed 22-term seeds, preserve 16 columns with arbitrary output recombination; arbitrary 5 or fewer new rank-one terms; no globally scoped conclusion"
+}

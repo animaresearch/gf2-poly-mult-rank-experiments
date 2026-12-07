@@ -1,0 +1,63 @@
+{
+  "id": "P7-10TO9-RECORDED",
+  "sourceSHA256": "4f53b906f5ca31461744adbffbd4402ab89f89214f742277dd24106ee1312578",
+  "deleted": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    13,
+    21,
+    22
+  ],
+  "retained": [
+    1,
+    2,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "budget": 9,
+  "control": {
+    "original49": 49,
+    "flip49": 49,
+    "unchangedRetained": true
+  },
+  "scope": "Pairwise two-dimensional quotient search covers this deletion set only, for arbitrary 9 or fewer rank-one replacement products and arbitrary output XOR recombination. Original and flipped seeds use the same retained product columns for this deletion.",
+  "stats": {
+    "roleDimension": 7,
+    "maxOutside": 2,
+    "keptRank": 12,
+    "candidates": 16129,
+    "zeroContribution": 2,
+    "nonzeroBuckets": 14280,
+    "bucketDimensionHistogram": {
+      "0": 13980,
+      "1": 291,
+      "2": 9
+    },
+    "passes": {
+      "zero": 0,
+      "lines": 0,
+      "planes": 0
+    },
+    "tested": {
+      "zero": 0,
+      "lines": 0,
+      "planes": 196
+    },
+    "pairLoop": 170670,
+    "maxCoverageOnTested": 4,
+    "solutions": []
+  }
+}
