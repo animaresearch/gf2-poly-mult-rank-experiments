@@ -4,6 +4,8 @@ This repository studies full binary polynomial multiplication over GF(2) through
 
 ### Research index
 
+**[Open the exact P7 and P8 formulas](research-2026-12-07/FORMULAS.md)** or [browse their verification code and data](research-2026-12-07/README.md). The files are readable here without downloading an archive.
+
 - **2026-12-07 P8:** A fourth 26-multiplication witness was checked on all 65,536 input pairs and is inequivalent to the original three under a common basis transformation with one-to-one term correspondence. The documented computation reports a minimum of 26 within its fixed 77-candidate set; the unrestricted 25-term question remains open. See the [research index](research-2026-12-07/README.md) for the verification scope and reproduction ZIP and hash guidance.
 - **2026-12-07 P7:** A 22-multiplication construction gives an upper bound; global existence of a 21-term decomposition remains open. See the [research index](research-2026-12-07/README.md) for the applicable conditions and reproduction ZIP and hash guidance.
 
