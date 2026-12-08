@@ -4,7 +4,7 @@ This note excludes a specific circuit topology for **any pair of ten-input Boole
 
 ## Model and theorem
 
-Work over the Boolean ring over $\mathbb F_2$, with $x_i^2=x_i$. XOR, affine input forms and constants are free. The first three products $p_i$ are products of affine input forms. Put $S=\operatorname{Aff}+\langle p_1,p_2,p_3\rangle$. Three more products $U,T,W$ each multiply two elements of $S$; the seventh AND is
+Work over the Boolean ring over $\mathbb F_2$, with $x_i^2=x_i$. XOR, affine input forms and constants are free. The first three products $p_i$ are products of affine input forms. Let $S$ be the sum of the space of affine functions and $\langle p_1,p_2,p_3\rangle$. Three more products $U,T,W$ each multiply two elements of $S$; the seventh AND is
 
 $$V=(U+T+a)(W+b),\qquad a,b\in S.$$
 
