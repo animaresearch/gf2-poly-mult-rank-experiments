@@ -1,0 +1,244 @@
+{
+  "ws": [
+    1,
+    18,
+    28
+  ],
+  "rows": [
+    {
+      "i": 0,
+      "j": 1,
+      "delta": 3,
+      "planes": 651,
+      "eligible": 0,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "delta": 7,
+      "planes": 651,
+      "eligible": 1,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "delta": 10,
+      "planes": 651,
+      "eligible": 0,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "delta": 14,
+      "planes": 651,
+      "eligible": 1,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "delta": 17,
+      "planes": 651,
+      "eligible": 0,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "delta": 21,
+      "planes": 651,
+      "eligible": 1,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "delta": 24,
+      "planes": 651,
+      "eligible": 1,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "delta": 28,
+      "planes": 651,
+      "eligible": 0,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "delta": 1,
+      "planes": 651,
+      "eligible": 1,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "delta": 3,
+      "planes": 651,
+      "eligible": 1,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "delta": 5,
+      "planes": 651,
+      "eligible": 0,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "delta": 7,
+      "planes": 651,
+      "eligible": 1,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "delta": 24,
+      "planes": 651,
+      "eligible": 0,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "delta": 26,
+      "planes": 651,
+      "eligible": 0,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "delta": 28,
+      "planes": 651,
+      "eligible": 0,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "delta": 30,
+      "planes": 651,
+      "eligible": 1,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "delta": 3,
+      "planes": 651,
+      "eligible": 0,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "delta": 7,
+      "planes": 651,
+      "eligible": 0,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "delta": 11,
+      "planes": 651,
+      "eligible": 1,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "delta": 15,
+      "planes": 651,
+      "eligible": 0,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "delta": 16,
+      "planes": 651,
+      "eligible": 1,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "delta": 20,
+      "planes": 651,
+      "eligible": 0,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "delta": 24,
+      "planes": 651,
+      "eligible": 1,
+      "triples": 0,
+      "first": null
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "delta": 28,
+      "planes": 651,
+      "eligible": 1,
+      "triples": 0,
+      "first": null
+    }
+  ],
+  "ctrl": {
+    "planes": 651,
+    "eligible": 3,
+    "triples": 1,
+    "first": [
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        16,
+        32
+      ]
+    ]
+  }
+}
